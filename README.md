@@ -67,7 +67,7 @@ python skills/machine-element-sizing/scripts/me_sizing.py shaft --Ma 70000 --Tm 
 **3. Ask in plain English:**
 > Size a machined steel shaft for 120 N·m steady torque and 70 N·m alternating bending, safety factor 1.5. Sut is 690 MPa and Sy is 580 MPa. List your assumptions.
 
-Your agent needs to be able to read files and run commands. If a skill does not work with your agent, please [open an issue](https://github.com/deepakbuildsai/mechanical-agent-skills/issues/new/choose).
+Your agent needs to be able to read files and run commands. If a skill does not work with your agent, please [open an issue](https://github.com/deepakbuildsai/mechanical-engineering-skills/issues/new/choose).
 
 ## Skills
 
@@ -123,7 +123,7 @@ Your agent needs to be able to read files and run commands. If a skill does not 
 
 ## Contributing
 
-New skills, fixes and wrong-result reports are welcome. Every skill here must show how its answer was checked. See [CONTRIBUTING.md](CONTRIBUTING.md) for how to add a skill, or [open an issue](https://github.com/deepakbuildsai/mechanical-agent-skills/issues/new/choose) to report a wrong result or request a skill.
+New skills, fixes and wrong-result reports are welcome. Every skill here must show how its answer was checked. See [CONTRIBUTING.md](CONTRIBUTING.md) for how to add a skill, or [open an issue](https://github.com/deepakbuildsai/mechanical-engineering-skills/issues/new/choose) to report a wrong result or request a skill.
 
 ## Learn with the course
 
